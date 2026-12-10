@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm Alex, I do software developemnt ⚡
+I'm Alex, I do software development ⚡
 
 Here are some nice projects of mine:
 
